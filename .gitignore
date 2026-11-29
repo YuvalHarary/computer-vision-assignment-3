@@ -1,0 +1,24 @@
+# datasets and checkpoints (downloaded by the notebooks in Colab)
+icv83551/datasets/cifar-10-batches-py/
+icv83551/datasets/*.tar.gz
+icv83551/datasets/coco_captioning/
+icv83551/datasets/*.npz
+icv83551/datasets/*.pt
+icv83551/datasets/*.pkl
+icv83551/exp/
+data/
+results/
+pretrained_model/
+*.pth
+dino_res.mp4
+
+# python build artifacts
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+
+# submission outputs
+a3_code_submission.zip
+a3_inline_submission.pdf
+Yuval_Harary_315112367.txt
